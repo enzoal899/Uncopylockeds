@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4"><External>null</External><External>nil</External><Item class="Workspace" referent="RBX0000000000000000000000000000004B"><Properties><string name="Name">Workspace</string><float name="Gravity">196.2</float></Properties><Item class="Part" referent="RBX00000000000000000000000000000001"><Properties><string name="Name">Baseplate</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4282795598</Color3uint8><Vector3 name="size"><X>500</X><Y>2</Y><Z>380</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-3</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Folder" referent="RBX0000000000000000000000000000000A"><Properties><string name="Name">Pitch</string></Properties><Item class="Part" referent="RBX00000000000000000000000000000002"><Properties><string name="Name">Cesped1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">1280</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4282291782</Color3uint8><Vector3 name="size"><X>20.0</X><Y>2</Y><Z>94</Z></Vector3><CoordinateFrame name="CFrame"><X>-70.0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000003"><Properties><string name="Name">Cesped2</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">1280</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4282951248</Color3uint8><Vector3 name="size"><X>20.0</X><Y>2</Y><Z>94</Z></Vector3><CoordinateFrame name="CFrame"><X>-50.0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000004"><Properties><string name="Name">Cesped3</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">1280</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4282291782</Color3uint8><Vector3 name="size"><X>20.0</X><Y>2</Y><Z>94</Z></Vector3><CoordinateFrame name="CFrame"><X>-30.0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000005"><Properties><string name="Name">Cesped4</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">1280</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4282951248</Color3uint8><Vector3 name="size"><X>20.0</X><Y>2</Y><Z>94</Z></Vector3><CoordinateFrame name="CFrame"><X>-10.0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000006"><Properties><string name="Name">Cesped5</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">1280</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4282291782</Color3uint8><Vector3 name="size"><X>20.0</X><Y>2</Y><Z>94</Z></Vector3><CoordinateFrame name="CFrame"><X>10.0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000007"><Properties><string name="Name">Cesped6</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">1280</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4282951248</Color3uint8><Vector3 name="size"><X>20.0</X><Y>2</Y><Z>94</Z></Vector3><CoordinateFrame name="CFrame"><X>30.0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000008"><Properties><string name="Name">Cesped7</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">1280</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4282291782</Color3uint8><Vector3 name="size"><X>20.0</X><Y>2</Y><Z>94</Z></Vector3><CoordinateFrame name="CFrame"><X>50.0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000009"><Properties><string name="Name">Cesped8</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">1280</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4282951248</Color3uint8><Vector3 name="size"><X>20.0</X><Y>2</Y><Z>94</Z></Vector3><CoordinateFrame name="CFrame"><X>70.0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item></Item><Item class="Folder" referent="RBX0000000000000000000000000000002B"><Properties><string name="Name">Lines</string></Properties><Item class="Part" referent="RBX0000000000000000000000000000000B"><Properties><string name="Name">LineaMedia</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>0.6</X><Y>0.1</Y><Z>94</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.05</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000000C"><Properties><string name="Name">AreaFrente-1</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>0.6</X><Y>0.1</Y><Z>44</Z></Vector3><CoordinateFrame name="CFrame"><X>-62</X><Y>0.05</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000000D"><Properties><string name="Name">AreaLado-1_-1</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>18</X><Y>0.1</Y><Z>0.6</Z></Vector3><CoordinateFrame name="CFrame"><X>-71</X><Y>0.05</Y><Z>-22</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000000E"><Properties><string name="Name">AreaLado-1_1</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>18</X><Y>0.1</Y><Z>0.6</Z></Vector3><CoordinateFrame name="CFrame"><X>-71</X><Y>0.05</Y><Z>22</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000000F"><Properties><string name="Name">AreaFrente1</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>0.6</X><Y>0.1</Y><Z>44</Z></Vector3><CoordinateFrame name="CFrame"><X>62</X><Y>0.05</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000010"><Properties><string name="Name">AreaLado1_-1</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>18</X><Y>0.1</Y><Z>0.6</Z></Vector3><CoordinateFrame name="CFrame"><X>71</X><Y>0.05</Y><Z>-22</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000011"><Properties><string name="Name">AreaLado1_1</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>18</X><Y>0.1</Y><Z>0.6</Z></Vector3><CoordinateFrame name="CFrame"><X>71</X><Y>0.05</Y><Z>22</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000012"><Properties><string name="Name">Circ0</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>9.91</X><Y>0.05</Y><Z>1.31</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000013"><Properties><string name="Name">Circ1</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>9.24</X><Y>0.05</Y><Z>3.83</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000014"><Properties><string name="Name">Circ2</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>7.93</X><Y>0.05</Y><Z>6.09</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000015"><Properties><string name="Name">Circ3</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>6.09</X><Y>0.05</Y><Z>7.93</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000016"><Properties><string name="Name">Circ4</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>3.83</X><Y>0.05</Y><Z>9.24</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000017"><Properties><string name="Name">Circ5</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>1.31</X><Y>0.05</Y><Z>9.91</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000018"><Properties><string name="Name">Circ6</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-1.31</X><Y>0.05</Y><Z>9.91</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000019"><Properties><string name="Name">Circ7</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-3.83</X><Y>0.05</Y><Z>9.24</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000001A"><Properties><string name="Name">Circ8</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-6.09</X><Y>0.05</Y><Z>7.93</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000001B"><Properties><string name="Name">Circ9</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-7.93</X><Y>0.05</Y><Z>6.09</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000001C"><Properties><string name="Name">Circ10</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-9.24</X><Y>0.05</Y><Z>3.83</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000001D"><Properties><string name="Name">Circ11</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-9.91</X><Y>0.05</Y><Z>1.31</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000001E"><Properties><string name="Name">Circ12</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-9.91</X><Y>0.05</Y><Z>-1.31</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000001F"><Properties><string name="Name">Circ13</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-9.24</X><Y>0.05</Y><Z>-3.83</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000020"><Properties><string name="Name">Circ14</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-7.93</X><Y>0.05</Y><Z>-6.09</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000021"><Properties><string name="Name">Circ15</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-6.09</X><Y>0.05</Y><Z>-7.93</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000022"><Properties><string name="Name">Circ16</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-3.83</X><Y>0.05</Y><Z>-9.24</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000023"><Properties><string name="Name">Circ17</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-1.31</X><Y>0.05</Y><Z>-9.91</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000024"><Properties><string name="Name">Circ18</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>1.31</X><Y>0.05</Y><Z>-9.91</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000025"><Properties><string name="Name">Circ19</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>3.83</X><Y>0.05</Y><Z>-9.24</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000026"><Properties><string name="Name">Circ20</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>6.09</X><Y>0.05</Y><Z>-7.93</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000027"><Properties><string name="Name">Circ21</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>7.93</X><Y>0.05</Y><Z>-6.09</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000028"><Properties><string name="Name">Circ22</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>9.24</X><Y>0.05</Y><Z>-3.83</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000029"><Properties><string name="Name">Circ23</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.0</X><Y>0.1</Y><Z>1.0</Z></Vector3><CoordinateFrame name="CFrame"><X>9.91</X><Y>0.05</Y><Z>-1.31</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000002A"><Properties><string name="Name">Punto</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1.5</X><Y>0.1</Y><Z>1.5</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.06</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item></Item><Item class="Folder" referent="RBX00000000000000000000000000000035"><Properties><string name="Name">Walls</string></Properties><Item class="Part" referent="RBX0000000000000000000000000000002C"><Properties><string name="Name">LateralN</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">false</bool><float name="Transparency">1</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294967295</Color3uint8><Vector3 name="size"><X>164</X><Y>40</Y><Z>2</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>20.0</Y><Z>-48</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000002D"><Properties><string name="Name">LateralS</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">false</bool><float name="Transparency">1</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294967295</Color3uint8><Vector3 name="size"><X>164</X><Y>40</Y><Z>2</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>20.0</Y><Z>48</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000002E"><Properties><string name="Name">Fondo-1_-1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">false</bool><float name="Transparency">1</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294967295</Color3uint8><Vector3 name="size"><X>2</X><Y>40</Y><Z>35.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-81</X><Y>20.0</Y><Z>-29.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000002F"><Properties><string name="Name">Fondo-1_1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">false</bool><float name="Transparency">1</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294967295</Color3uint8><Vector3 name="size"><X>2</X><Y>40</Y><Z>35.0</Z></Vector3><CoordinateFrame name="CFrame"><X>-81</X><Y>20.0</Y><Z>29.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000030"><Properties><string name="Name">Sobre-1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">false</bool><float name="Transparency">1</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294967295</Color3uint8><Vector3 name="size"><X>2</X><Y>32</Y><Z>24</Z></Vector3><CoordinateFrame name="CFrame"><X>-81</X><Y>24.0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000031"><Properties><string name="Name">Fondo1_-1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">false</bool><float name="Transparency">1</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294967295</Color3uint8><Vector3 name="size"><X>2</X><Y>40</Y><Z>35.0</Z></Vector3><CoordinateFrame name="CFrame"><X>81</X><Y>20.0</Y><Z>-29.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000032"><Properties><string name="Name">Fondo1_1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">false</bool><float name="Transparency">1</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294967295</Color3uint8><Vector3 name="size"><X>2</X><Y>40</Y><Z>35.0</Z></Vector3><CoordinateFrame name="CFrame"><X>81</X><Y>20.0</Y><Z>29.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000033"><Properties><string name="Name">Sobre1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">false</bool><float name="Transparency">1</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294967295</Color3uint8><Vector3 name="size"><X>2</X><Y>32</Y><Z>24</Z></Vector3><CoordinateFrame name="CFrame"><X>81</X><Y>24.0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000034"><Properties><string name="Name">Techo</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">false</bool><float name="Transparency">1</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294967295</Color3uint8><Vector3 name="size"><X>170</X><Y>2</Y><Z>104</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>41</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item></Item><Item class="Folder" referent="RBX00000000000000000000000000000046"><Properties><string name="Name">Goals</string></Properties><Item class="Part" referent="RBX00000000000000000000000000000036"><Properties><string name="Name">GoalRed</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">true</bool><bool name="CastShadow">false</bool><float name="Transparency">1</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4292620850</Color3uint8><Vector3 name="size"><X>6.5</X><Y>8</Y><Z>23</Z></Vector3><CoordinateFrame name="CFrame"><X>-83.5</X><Y>4.0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000003E"><Properties><string name="Name">GoalBlue</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">true</bool><bool name="CastShadow">false</bool><float name="Transparency">1</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4281495260</Color3uint8><Vector3 name="size"><X>6.5</X><Y>8</Y><Z>23</Z></Vector3><CoordinateFrame name="CFrame"><X>83.5</X><Y>4.0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item></Item><Item class="Folder" referent="RBX00000000000000000000000000000047"><Properties><string name="Name">GoalFrames</string></Properties><Item class="Part" referent="RBX00000000000000000000000000000037"><Properties><string name="Name">RedGoalRedFondo</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.6</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>0.5</X><Y>8.5</Y><Z>25</Z></Vector3><CoordinateFrame name="CFrame"><X>-87.25</X><Y>4.0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000038"><Properties><string name="Name">RedGoalRedLado-1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.6</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>7</X><Y>8.5</Y><Z>0.5</Z></Vector3><CoordinateFrame name="CFrame"><X>-83.5</X><Y>4.0</Y><Z>-12.25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000039"><Properties><string name="Name">PosteGoalRed-1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1</X><Y>8</Y><Z>1</Z></Vector3><CoordinateFrame name="CFrame"><X>-80</X><Y>4.0</Y><Z>-12.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000003A"><Properties><string name="Name">RedGoalRedLado1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.6</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>7</X><Y>8.5</Y><Z>0.5</Z></Vector3><CoordinateFrame name="CFrame"><X>-83.5</X><Y>4.0</Y><Z>12.25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000003B"><Properties><string name="Name">PosteGoalRed1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1</X><Y>8</Y><Z>1</Z></Vector3><CoordinateFrame name="CFrame"><X>-80</X><Y>4.0</Y><Z>12.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000003C"><Properties><string name="Name">RedGoalRedTecho</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.6</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>7</X><Y>0.5</Y><Z>25</Z></Vector3><CoordinateFrame name="CFrame"><X>-83.5</X><Y>8.25</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000003D"><Properties><string name="Name">LargueroGoalRed</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1</X><Y>1</Y><Z>25</Z></Vector3><CoordinateFrame name="CFrame"><X>-80</X><Y>8</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000003F"><Properties><string name="Name">RedGoalBlueFondo</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.6</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>0.5</X><Y>8.5</Y><Z>25</Z></Vector3><CoordinateFrame name="CFrame"><X>87.25</X><Y>4.0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000040"><Properties><string name="Name">RedGoalBlueLado-1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.6</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>7</X><Y>8.5</Y><Z>0.5</Z></Vector3><CoordinateFrame name="CFrame"><X>83.5</X><Y>4.0</Y><Z>-12.25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000041"><Properties><string name="Name">PosteGoalBlue-1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1</X><Y>8</Y><Z>1</Z></Vector3><CoordinateFrame name="CFrame"><X>80</X><Y>4.0</Y><Z>-12.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000042"><Properties><string name="Name">RedGoalBlueLado1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.6</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>7</X><Y>8.5</Y><Z>0.5</Z></Vector3><CoordinateFrame name="CFrame"><X>83.5</X><Y>4.0</Y><Z>12.25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000043"><Properties><string name="Name">PosteGoalBlue1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1</X><Y>8</Y><Z>1</Z></Vector3><CoordinateFrame name="CFrame"><X>80</X><Y>4.0</Y><Z>12.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000044"><Properties><string name="Name">RedGoalBlueTecho</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.6</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>7</X><Y>0.5</Y><Z>25</Z></Vector3><CoordinateFrame name="CFrame"><X>83.5</X><Y>8.25</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000000000000000000000000000045"><Properties><string name="Name">LargueroGoalBlue</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">272</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4294309365</Color3uint8><Vector3 name="size"><X>1</X><Y>1</Y><Z>25</Z></Vector3><CoordinateFrame name="CFrame"><X>80</X><Y>8</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item></Item><Item class="SpawnLocation" referent="RBX00000000000000000000000000000048"><Properties><string name="Name">SpawnRojo</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.7</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4292620850</Color3uint8><Vector3 name="size"><X>10</X><Y>0.1</Y><Z>40</Z></Vector3><CoordinateFrame name="CFrame"><X>-40</X><Y>0.05</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token><bool name="Neutral">false</bool><int name="TeamColor">1004</int><int name="Duration">0</int><bool name="AllowTeamChangeOnTouch">false</bool><bool name="Enabled">true</bool></Properties></Item><Item class="SpawnLocation" referent="RBX00000000000000000000000000000049"><Properties><string name="Name">SpawnAzul</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.7</float><token name="Material">256</token><token name="shape">1</token><Color3uint8 name="Color3uint8">4281495260</Color3uint8><Vector3 name="size"><X>10</X><Y>0.1</Y><Z>40</Z></Vector3><CoordinateFrame name="CFrame"><X>40</X><Y>0.05</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token><bool name="Neutral">false</bool><int name="TeamColor">23</int><int name="Duration">0</int><bool name="AllowTeamChangeOnTouch">false</bool><bool name="Enabled">true</bool></Properties></Item><Item class="Part" referent="RBX0000000000000000000000000000004A"><Properties><string name="Name">Ball</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><bool name="CanTouch">true</bool><bool name="CastShadow">true</bool><float name="Transparency">0.0</float><token name="Material">272</token><token name="shape">0</token><Color3uint8 name="Color3uint8">4294967295</Color3uint8><Vector3 name="size"><X>3</X><Y>3</Y><Z>3</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>2</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="LeftSurface">0</token><token name="RightSurface">0</token><token name="FrontSurface">0</token><token name="BackSurface">0</token></Properties></Item></Item><Item class="Lighting" referent="RBX0000000000000000000000000000004C"><Properties><string name="Name">Lighting</string><float name="ClockTime">14</float><float name="Brightness">3</float></Properties></Item><Item class="ReplicatedStorage" referent="RBX0000000000000000000000000000004D"><Properties><string name="Name">ReplicatedStorage</string></Properties></Item><Item class="ServerScriptService" referent="RBX0000000000000000000000000000004F"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX0000000000000000000000000000004E"><Properties><string name="Name">MatchServer</string><bool name="Disabled">false</bool><ProtectedString name="Source"><![CDATA[-- Servidor del partido: pelota, goles, acciones (Shoot / Pass / Tackle / GK) y ciclo de partidos automaticos.
+local Players = game:GetService("Players")
+local RS = game:GetService("ReplicatedStorage")
+local Teams = game:GetService("Teams")
+local RunService = game:GetService("RunService")
+local Debris = game:GetService("Debris")
+
+local CFG = {
+	MatchTime = 300,     -- segundos por partido
+	Intermission = 15,   -- segundos entre partidos
+	Reach = 9,           -- distancia maxima al balon para patear/pasar
+	BoxX = 62,           -- el area empieza a |x| >= 62
+	BoxZ = 22,           -- y |z| <= 22
+}
+local COOLDOWN = { Shoot = 0.6, Pass = 0.6, Tackle = 3, GK = 1.5, Dive = 3 }
+
+-- Equipos
+local redTeam = Instance.new("Team")
+redTeam.Name = "Rojo"
+redTeam.TeamColor = BrickColor.new("Really red")
+redTeam.AutoAssignable = false
+redTeam.Parent = Teams
+
+local blueTeam = Instance.new("Team")
+blueTeam.Name = "Azul"
+blueTeam.TeamColor = BrickColor.new("Bright blue")
+blueTeam.AutoAssignable = false
+blueTeam.Parent = Teams
+
+-- Estado compartido con los clientes
+local state = Instance.new("Folder")
+state.Name = "GameState"
+state.Parent = RS
+local function makeValue(class, name, v)
+	local o = Instance.new(class)
+	o.Name = name
+	o.Value = v
+	o.Parent = state
+	return o
+end
+local status = makeValue("StringValue", "Status", "Intermission")
+local redScore = makeValue("IntValue", "Rojo", 0)
+local blueScore = makeValue("IntValue", "Azul", 0)
+local timeLeft = makeValue("IntValue", "TimeLeft", 0)
+local message = makeValue("StringValue", "Message", "")
+
+local actionRemote = Instance.new("RemoteEvent")
+actionRemote.Name = "Action"
+actionRemote.Parent = RS
+local noticeRemote = Instance.new("RemoteEvent")
+noticeRemote.Name = "Notice"
+noticeRemote.Parent = RS
+
+-- Balon
+local ball = workspace:WaitForChild("Ball")
+ball.CustomPhysicalProperties = PhysicalProperties.new(0.6, 0.6, 0.7, 1, 1)
+local CENTER = Vector3.new(0, 2, 0)
+
+local function resetBall()
+	ball.AssemblyLinearVelocity = Vector3.zero
+	ball.AssemblyAngularVelocity = Vector3.zero
+	ball.CFrame = CFrame.new(CENTER)
+end
+resetBall()
+pcall(function() ball:SetNetworkOwner(nil) end)
+
+-- Rozamiento con el cesped (la esfera rueda sin parar si no)
+RunService.Heartbeat:Connect(function(dt)
+	if ball.Position.Y < 2.6 then
+		local f = math.clamp(1 - 0.7 * dt, 0, 1)
+		local v = ball.AssemblyLinearVelocity
+		ball.AssemblyLinearVelocity = Vector3.new(v.X * f, v.Y, v.Z * f)
+		ball.AssemblyAngularVelocity = ball.AssemblyAngularVelocity * f
+	end
+end)
+
+-- Utilidades
+local function notice(plr, text)
+	noticeRemote:FireClient(plr, text)
+end
+
+local function flat(v)
+	local f = Vector3.new(v.X, 0, v.Z)
+	if f.Magnitude < 0.001 then
+		return Vector3.new(0, 0, -1)
+	end
+	return f.Unit
+end
+
+local function defendSign(plr)
+	-- Rojo defiende x negativo, Azul x positivo
+	if plr.Team == redTeam then return -1 end
+	return 1
+end
+
+local function inOwnBox(plr, pos)
+	local s = defendSign(plr)
+	return (pos.X * s) >= CFG.BoxX and math.abs(pos.Z) <= CFG.BoxZ
+end
+
+local lastUse = {}
+local function onCooldown(plr, act)
+	local t = lastUse[plr]
+	if not t then return false end
+	local last = t[act]
+	return last ~= nil and (os.clock() - last) < COOLDOWN[act]
+end
+local function stamp(plr, act)
+	local t = lastUse[plr]
+	if not t then
+		t = {}
+		lastUse[plr] = t
+	end
+	t[act] = os.clock()
+end
+
+local function dash(root, velocity, duration)
+	local att = Instance.new("Attachment")
+	att.Parent = root
+	local lv = Instance.new("LinearVelocity")
+	lv.Attachment0 = att
+	lv.MaxForce = 1e7
+	lv.VectorVelocity = velocity
+	lv.RelativeTo = Enum.ActuatorRelativeTo.World
+	lv.Parent = root
+	Debris:AddItem(lv, duration)
+	Debris:AddItem(att, duration)
+end
+
+-- Acciones
+-- Shoot / Pass / GK reciben "power" (0 a 1) segun cuanto tiempo se mantuvo la barra de carga:
+-- verde (0-0.33) suave, amarillo (0.33-0.66) medio, rojo (0.66-1) fuerte.
+local actions = {}
+
+local function getPower(a)
+	local p = tonumber(a)
+	if not p or p ~= p then p = 0 end
+	return math.clamp(p, 0, 1)
+end
+
+function actions.Shoot(plr, root, hum, a)
+	if (root.Position - ball.Position).Magnitude > CFG.Reach then return false end
+	local p = getPower(a)
+	local look = flat(root.CFrame.LookVector)
+	ball.AssemblyLinearVelocity = look * (35 + p * 80) + Vector3.new(0, 8 + p * 18, 0)
+	return true
+end
+
+-- Pass: igual que Shoot pero mas suave
+function actions.Pass(plr, root, hum, a)
+	if (root.Position - ball.Position).Magnitude > CFG.Reach then return false end
+	local p = getPower(a)
+	local look = flat(root.CFrame.LookVector)
+	ball.AssemblyLinearVelocity = look * (22 + p * 40) + Vector3.new(0, 3 + p * 6, 0)
+	return true
+end
+
+function actions.Tackle(plr, root, hum)
+	local look = flat(root.CFrame.LookVector)
+	dash(root, look * 50, 0.3)
+	task.spawn(function()
+		local hit = {}
+		local touchedBall = false
+		local t0 = os.clock()
+		while os.clock() - t0 < 0.35 do
+			for _, m in ipairs(Players:GetPlayers()) do
+				if m ~= plr and m.Team ~= plr.Team and not hit[m] and m.Character then
+					local r = m.Character:FindFirstChild("HumanoidRootPart")
+					local h = m.Character:FindFirstChildOfClass("Humanoid")
+					if r and h and (r.Position - root.Position).Magnitude < 5.5 then
+						hit[m] = true
+						h.PlatformStand = true
+						r:ApplyImpulse(look * r.AssemblyMass * 25 + Vector3.new(0, r.AssemblyMass * 15, 0))
+						task.delay(1.2, function()
+							if h.Parent then h.PlatformStand = false end
+						end)
+					end
+				end
+			end
+			if not touchedBall and (ball.Position - root.Position).Magnitude < 6.5 then
+				touchedBall = true
+				ball.AssemblyLinearVelocity = look * 35 + Vector3.new(0, 6, 0)
+			end
+			task.wait(0.03)
+		end
+	end)
+	return true
+end
+
+-- GK: el portero saca el balon (con barra de carga) si esta en su area
+function actions.GK(plr, root, hum, a)
+	if not inOwnBox(plr, root.Position) then
+		notice(plr, "GK solo funciona dentro de tu area")
+		return false
+	end
+	if (root.Position - ball.Position).Magnitude > CFG.Reach + 2 then return false end
+	local p = getPower(a)
+	local look = flat(root.CFrame.LookVector)
+	ball.AssemblyLinearVelocity = look * (40 + p * 70) + Vector3.new(0, 12 + p * 16, 0)
+	return true
+end
+
+-- Dive: el portero se lanza a la izquierda ("L") o derecha ("R") respecto a la camara
+function actions.Dive(plr, root, hum, side, camRight)
+	if not inOwnBox(plr, root.Position) then
+		notice(plr, "GK solo funciona dentro de tu area")
+		return false
+	end
+	local sideSign = (side == "L") and -1 or 1
+	local right
+	if typeof(camRight) == "Vector3" and camRight.Magnitude > 0.1 and camRight.Magnitude < 1.5 then
+		right = flat(camRight)
+	else
+		right = flat(root.CFrame.RightVector)
+	end
+	local dir = right * sideSign
+	dash(root, dir * 42 + Vector3.new(0, 12, 0), 0.45)
+	local defSign = defendSign(plr)
+	task.spawn(function()
+		local t0 = os.clock()
+		while os.clock() - t0 < 0.9 do
+			if (ball.Position - root.Position).Magnitude < 10 then
+				ball.AssemblyLinearVelocity = Vector3.new(-defSign * 45, 22, (math.random() - 0.5) * 40)
+				break
+			end
+			task.wait(0.03)
+		end
+	end)
+	return true
+end
+
+actionRemote.OnServerEvent:Connect(function(plr, act, a, b)
+	if type(act) ~= "string" or COOLDOWN[act] == nil then return end
+	if not plr.Team then return end
+	local char = plr.Character
+	local root = char and char:FindFirstChild("HumanoidRootPart")
+	local hum = char and char:FindFirstChildOfClass("Humanoid")
+	if not root or not hum or hum.Health <= 0 then return end
+	if onCooldown(plr, act) then return end
+	if actions[act](plr, root, hum, a, b) then
+		stamp(plr, act)
+	end
+end)
+
+-- Goles
+local goalLock = false
+local function onGoal(scorerTeam)
+	if goalLock then return end
+	goalLock = true
+	if status.Value == "Playing" then
+		if scorerTeam == "Rojo" then
+			redScore.Value += 1
+		else
+			blueScore.Value += 1
+		end
+		message.Value = "⚽ ¡GOL de " .. scorerTeam .. "!"
+		task.wait(3)
+		message.Value = ""
+	else
+		task.wait(2)
+	end
+	resetBall()
+	goalLock = false
+end
+
+local goals = workspace:WaitForChild("Goals")
+goals:WaitForChild("GoalRed").Touched:Connect(function(hit)
+	if hit == ball then onGoal("Azul") end -- el balon entro en la porteria roja
+end)
+goals:WaitForChild("GoalBlue").Touched:Connect(function(hit)
+	if hit == ball then onGoal("Rojo") end
+end)
+
+-- Equipos y personajes
+local function assignTeam(plr)
+	local r, b = 0, 0
+	for _, p in ipairs(Players:GetPlayers()) do
+		if p ~= plr then
+			if p.Team == redTeam then r += 1 elseif p.Team == blueTeam then b += 1 end
+		end
+	end
+	plr.Team = (r <= b) and redTeam or blueTeam
+end
+
+local function setupPlayer(plr)
+	if not plr.Team then assignTeam(plr) end
+	plr.CharacterAdded:Connect(function(char)
+		local root = char:WaitForChild("HumanoidRootPart", 5)
+		local hum = char:WaitForChild("Humanoid", 5)
+		if not root or not hum then return end
+		hum.WalkSpeed = 18
+		task.wait(0.1)
+		local pos = root.Position
+		char:PivotTo(CFrame.lookAt(pos, Vector3.new(0, pos.Y, pos.Z)))
+		task.wait(0.4)
+		for _, part in ipairs(char:GetChildren()) do
+			if part:IsA("BasePart") and (string.find(part.Name, "Torso") or string.find(part.Name, "Arm")) then
+				part.Color = plr.Team.TeamColor.Color
+			end
+		end
+	end)
+end
+
+Players.PlayerAdded:Connect(setupPlayer)
+for _, p in ipairs(Players:GetPlayers()) do
+	task.spawn(setupPlayer, p)
+end
+Players.PlayerRemoving:Connect(function(plr)
+	lastUse[plr] = nil
+end)
+
+-- Ciclo automatico de partidos
+local function respawnAll()
+	for _, p in ipairs(Players:GetPlayers()) do
+		task.spawn(function()
+			p:LoadCharacter()
+		end)
+	end
+end
+
+while true do
+	status.Value = "Intermission"
+	for t = CFG.Intermission, 1, -1 do
+		timeLeft.Value = t
+		message.Value = "El partido empieza en " .. t .. "s"
+		task.wait(1)
+	end
+
+	redScore.Value = 0
+	blueScore.Value = 0
+	respawnAll()
+	resetBall()
+	status.Value = "Playing"
+	message.Value = "¡Comienza el partido!"
+	task.delay(3, function()
+		if status.Value == "Playing" and not goalLock then message.Value = "" end
+	end)
+
+	for t = CFG.MatchTime, 1, -1 do
+		timeLeft.Value = t
+		task.wait(1)
+	end
+
+	timeLeft.Value = 0
+	status.Value = "Ended"
+	if redScore.Value > blueScore.Value then
+		message.Value = "🏆 ¡Gana Rojo! " .. redScore.Value .. " - " .. blueScore.Value
+	elseif blueScore.Value > redScore.Value then
+		message.Value = "🏆 ¡Gana Azul! " .. blueScore.Value .. " - " .. redScore.Value
+	else
+		message.Value = "Empate " .. redScore.Value .. " - " .. blueScore.Value
+	end
+	task.wait(8)
+end
+]]></ProtectedString></Properties></Item></Item><Item class="StarterPlayer" referent="RBX00000000000000000000000000000052"><Properties><string name="Name">StarterPlayer</string></Properties><Item class="StarterPlayerScripts" referent="RBX00000000000000000000000000000050"><Properties><string name="Name">StarterPlayerScripts</string></Properties><Item class="LocalScript" referent="RBX00000000000000000000000000000051"><Properties><string name="Name">SoccerUI</string><bool name="Disabled">false</bool><ProtectedString name="Source"><![CDATA[-- Interfaz: marcador, barra de carga, botones Shoot / Pass / GK, Izquierda / Derecha y avisos.
+-- Controles PC: E = Shoot, Q = Pass, R = Tackle, F = GK (sacar balon), Z = portero a la izquierda, C = portero a la derecha.
+-- Shoot / Pass / GK: manten pulsado para cargar la barra (verde -> amarillo -> rojo) y suelta para patear.
+-- Celular: toca la pantalla para hacer Tackle.
+local Players = game:GetService("Players")
+local RS = game:GetService("ReplicatedStorage")
+local UIS = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+
+local player = Players.LocalPlayer
+local state = RS:WaitForChild("GameState")
+local action = RS:WaitForChild("Action")
+local noticeRemote = RS:WaitForChild("Notice")
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "SoccerGui"
+gui.ResetOnSpawn = false
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local function corner(obj, r)
+	local c = Instance.new("UICorner")
+	c.CornerRadius = r
+	c.Parent = obj
+end
+
+-- Marcador
+local board = Instance.new("Frame")
+board.AnchorPoint = Vector2.new(0.5, 0)
+board.Position = UDim2.new(0.5, 0, 0, 8)
+board.Size = UDim2.new(0, 380, 0, 78)
+board.BackgroundColor3 = Color3.fromRGB(20, 20, 28)
+board.BackgroundTransparency = 0.25
+board.BorderSizePixel = 0
+board.Parent = gui
+corner(board, UDim.new(0, 12))
+
+local scoreLabel = Instance.new("TextLabel")
+scoreLabel.BackgroundTransparency = 1
+scoreLabel.Size = UDim2.new(1, 0, 0, 44)
+scoreLabel.Position = UDim2.new(0, 0, 0, 4)
+scoreLabel.Font = Enum.Font.GothamBold
+scoreLabel.TextSize = 26
+scoreLabel.TextColor3 = Color3.new(1, 1, 1)
+scoreLabel.RichText = true
+scoreLabel.Parent = board
+
+local msgLabel = Instance.new("TextLabel")
+msgLabel.BackgroundTransparency = 1
+msgLabel.Size = UDim2.new(1, -16, 0, 26)
+msgLabel.Position = UDim2.new(0, 8, 0, 48)
+msgLabel.Font = Enum.Font.Gotham
+msgLabel.TextSize = 17
+msgLabel.TextColor3 = Color3.fromRGB(255, 230, 120)
+msgLabel.Parent = board
+
+local function fmtTime(s)
+	return string.format("%d:%02d", math.floor(s / 60), s % 60)
+end
+
+local function refresh()
+	local r = state:FindFirstChild("Rojo")
+	local b = state:FindFirstChild("Azul")
+	local t = state:FindFirstChild("TimeLeft")
+	local m = state:FindFirstChild("Message")
+	if not (r and b and t and m) then return end
+	scoreLabel.Text = string.format(
+		'<font color="#ff6b6b">ROJO %d</font>   <font color="#ffffff">%s</font>   <font color="#6bb6ff">%d AZUL</font>',
+		r.Value, fmtTime(t.Value), b.Value
+	)
+	msgLabel.Text = m.Value
+end
+for _, v in ipairs(state:GetChildren()) do
+	v.Changed:Connect(refresh)
+end
+refresh()
+
+-- Barra de carga (abajo, pequena)
+local CHARGE_TIME = 1.5 -- segundos para llegar a rojo (maximo)
+local GREEN = Color3.fromRGB(80, 220, 100)
+local YELLOW = Color3.fromRGB(245, 210, 60)
+local RED = Color3.fromRGB(235, 60, 60)
+
+local barBack = Instance.new("Frame")
+barBack.AnchorPoint = Vector2.new(0.5, 1)
+barBack.Position = UDim2.new(0.5, 0, 1, -16)
+barBack.Size = UDim2.new(0, 220, 0, 14)
+barBack.BackgroundColor3 = Color3.fromRGB(15, 15, 20)
+barBack.BackgroundTransparency = 0.3
+barBack.BorderSizePixel = 0
+barBack.Visible = false
+barBack.Parent = gui
+corner(barBack, UDim.new(0, 7))
+
+local barFill = Instance.new("Frame")
+barFill.Size = UDim2.new(0, 0, 1, 0)
+barFill.BackgroundColor3 = GREEN
+barFill.BorderSizePixel = 0
+barFill.Parent = barBack
+corner(barFill, UDim.new(0, 7))
+
+local barLabel = Instance.new("TextLabel")
+barLabel.AnchorPoint = Vector2.new(0.5, 1)
+barLabel.Position = UDim2.new(0.5, 0, 0, -2)
+barLabel.Size = UDim2.new(1, 0, 0, 18)
+barLabel.BackgroundTransparency = 1
+barLabel.Font = Enum.Font.GothamBold
+barLabel.TextSize = 14
+barLabel.TextColor3 = Color3.new(1, 1, 1)
+barLabel.Parent = barBack
+
+local function powerColor(p)
+	if p < 0.33 then return GREEN end
+	if p < 0.66 then return YELLOW end
+	return RED
+end
+
+-- Acciones con carga: Shoot, Pass, GK
+local chargeDefs = {
+	Shoot = { key = Enum.KeyCode.E, cd = 0.6, color = Color3.fromRGB(230, 70, 70), text = "Shoot" },
+	Pass = { key = Enum.KeyCode.Q, cd = 0.6, color = Color3.fromRGB(70, 160, 230), text = "Pass" },
+	GK = { key = Enum.KeyCode.F, cd = 1.5, color = Color3.fromRGB(80, 200, 120), text = "GK" },
+}
+local order = { "Shoot", "Pass", "GK" }
+
+local busy = {}
+local buttons = {}
+local charging = nil -- { name, t0, input }
+
+local function setBusy(name, cd)
+	busy[name] = true
+	local btn = buttons[name]
+	if btn then
+		btn.BackgroundTransparency = 0.65
+		btn.TextTransparency = 0.5
+	end
+	task.delay(cd, function()
+		busy[name] = nil
+		if btn then
+			btn.BackgroundTransparency = 0.1
+			btn.TextTransparency = 0
+		end
+	end)
+end
+
+local function startCharge(name, input)
+	if charging or busy[name] then return end
+	charging = { name = name, t0 = os.clock(), input = input }
+	barLabel.Text = chargeDefs[name].text
+	barFill.Size = UDim2.new(0, 0, 1, 0)
+	barFill.BackgroundColor3 = GREEN
+	barBack.Visible = true
+end
+
+local function releaseCharge()
+	if not charging then return end
+	local name = charging.name
+	local p = math.clamp((os.clock() - charging.t0) / CHARGE_TIME, 0, 1)
+	charging = nil
+	barBack.Visible = false
+	action:FireServer(name, p)
+	setBusy(name, chargeDefs[name].cd)
+end
+
+RunService.RenderStepped:Connect(function()
+	if charging then
+		local p = math.clamp((os.clock() - charging.t0) / CHARGE_TIME, 0, 1)
+		barFill.Size = UDim2.new(p, 0, 1, 0)
+		barFill.BackgroundColor3 = powerColor(p)
+	end
+end)
+
+-- Botones: Shoot, Pass, GK (manten pulsado)
+for i, name in ipairs(order) do
+	local d = chargeDefs[name]
+	local btn = Instance.new("TextButton")
+	btn.AnchorPoint = Vector2.new(1, 1)
+	btn.Position = UDim2.new(1, -16 - ((i - 1) % 2) * 92, 1, -150 - math.floor((i - 1) / 2) * 92)
+	btn.Size = UDim2.new(0, 82, 0, 82)
+	btn.BackgroundColor3 = d.color
+	btn.BackgroundTransparency = 0.1
+	btn.Font = Enum.Font.GothamBold
+	btn.TextSize = 16
+	btn.TextColor3 = Color3.new(1, 1, 1)
+	btn.Text = d.text .. "\n[" .. d.key.Name .. "]"
+	btn.AutoButtonColor = false
+	btn.Parent = gui
+	corner(btn, UDim.new(1, 0))
+	buttons[name] = btn
+	btn.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			startCharge(name, input)
+		end
+	end)
+end
+
+-- Botones del portero: Izquierda / Derecha (a la derecha de la pantalla)
+local function dive(side)
+	if busy.Dive then return end
+	local cam = workspace.CurrentCamera
+	local camRight = cam and cam.CFrame.RightVector or Vector3.new(1, 0, 0)
+	action:FireServer("Dive", side, camRight)
+	setBusy("Dive", 3)
+end
+
+local diveBtns = {}
+for i, info in ipairs({ { "L", "Izquierda", Enum.KeyCode.Z }, { "R", "Derecha", Enum.KeyCode.C } }) do
+	local btn = Instance.new("TextButton")
+	btn.AnchorPoint = Vector2.new(1, 0.5)
+	btn.Position = UDim2.new(1, -16, 0.5, (i == 1) and -48 or 48)
+	btn.Size = UDim2.new(0, 110, 0, 80)
+	btn.BackgroundColor3 = Color3.fromRGB(60, 160, 100)
+	btn.BackgroundTransparency = 0.1
+	btn.Font = Enum.Font.GothamBold
+	btn.TextSize = 16
+	btn.TextColor3 = Color3.new(1, 1, 1)
+	btn.Text = info[2] .. "\n[" .. info[3].Name .. "]"
+	btn.AutoButtonColor = true
+	btn.Parent = gui
+	corner(btn, UDim.new(0, 14))
+	btn.Activated:Connect(function()
+		dive(info[1])
+	end)
+	diveBtns[#diveBtns + 1] = btn
+end
+
+-- Teclado
+local function tackle()
+	if busy.Tackle then return end
+	action:FireServer("Tackle")
+	setBusy("Tackle", 3)
+end
+
+UIS.InputBegan:Connect(function(input, processed)
+	if processed then return end
+	if input.UserInputType ~= Enum.UserInputType.Keyboard then return end
+	for _, name in ipairs(order) do
+		if input.KeyCode == chargeDefs[name].key then
+			startCharge(name, input)
+			return
+		end
+	end
+	if input.KeyCode == Enum.KeyCode.R then
+		tackle()
+	elseif input.KeyCode == Enum.KeyCode.Z then
+		dive("L")
+	elseif input.KeyCode == Enum.KeyCode.C then
+		dive("R")
+	end
+end)
+
+UIS.InputEnded:Connect(function(input)
+	if not charging then return end
+	if input == charging.input
+		or (input.UserInputType == Enum.UserInputType.Keyboard and input.KeyCode == chargeDefs[charging.name].key)
+		or (charging.input.UserInputType == Enum.UserInputType.MouseButton1 and input.UserInputType == Enum.UserInputType.MouseButton1)
+	then
+		releaseCharge()
+	end
+end)
+
+-- Celular: tocar la pantalla = Tackle
+UIS.TouchTap:Connect(function(positions, processed)
+	if processed then return end
+	tackle()
+end)
+
+-- Ayuda
+local help = Instance.new("TextLabel")
+help.AnchorPoint = Vector2.new(0, 1)
+help.Position = UDim2.new(0, 10, 1, -10)
+help.Size = UDim2.new(0, 330, 0, 20)
+help.BackgroundTransparency = 1
+help.TextXAlignment = Enum.TextXAlignment.Left
+help.Font = Enum.Font.Gotham
+help.TextSize = 13
+help.TextColor3 = Color3.fromRGB(230, 230, 230)
+help.Text = "E Shoot · Q Pass · R Tackle · F GK · Z/C portero izq/der (manten para cargar)"
+help.Visible = not UIS.TouchEnabled
+help.Parent = gui
+
+-- Avisos
+local toast = Instance.new("TextLabel")
+toast.AnchorPoint = Vector2.new(0.5, 1)
+toast.Position = UDim2.new(0.5, 0, 1, -50)
+toast.Size = UDim2.new(0, 360, 0, 36)
+toast.BackgroundColor3 = Color3.fromRGB(20, 20, 28)
+toast.BackgroundTransparency = 0.3
+toast.TextColor3 = Color3.new(1, 1, 1)
+toast.Font = Enum.Font.GothamMedium
+toast.TextSize = 18
+toast.Visible = false
+toast.Parent = gui
+corner(toast, UDim.new(0, 8))
+
+local toastId = 0
+noticeRemote.OnClientEvent:Connect(function(text)
+	toastId += 1
+	local id = toastId
+	toast.Text = tostring(text)
+	toast.Visible = true
+	task.delay(2.5, function()
+		if id == toastId then toast.Visible = false end
+	end)
+end)
+]]></ProtectedString></Properties></Item></Item></Item><Item class="Teams" referent="RBX00000000000000000000000000000053"><Properties><string name="Name">Teams</string></Properties></Item></roblox>
